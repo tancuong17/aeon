@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang chủ</title>
+    <link rel="stylesheet" href="../CSS/seasonings_ready.css">
+    <link rel="shortcut icon" href="../IMAGES/aeon-mall-logo.jpg" >
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk" rel="stylesheet">
+<body>
+    <header id="header">
+        <div class="header-element">
+            <img src="../IMAGES/menu.png" alt="menu" class="icon">
+        </div>
+        <div>
+            <img src="../IMAGES/AEON_logo.svg.webp" alt="logo" id="logo">
+        </div>
+        <div class="header-element">
+            <img src="../IMAGES/ad6011d817e28728bfc75363f4eb9074.gif" alt="menu" class="icon">
+        </div>
+    </header>
+    <div id="first-title">
+        <img class="icon" src="https://media.istockphoto.com/id/1297022524/vector/female-in-apron-smiling-cook-omelet-on-pan-flat-design-illustration-vector.jpg?s=612x612&w=0&k=20&c=rcjHKIKmyaB5M184ti6Fr3_8op4xil7QfnW3wDhhFlU=" alt="icon">
+        <p>Cân gia vị</p>
+    </div>
+    <div id="order-table">
+        <div class="order-element">
+            <div class="order-element-header">
+                <p>CƠM CHIÊN TỎI TRỨNG</p>
+                <input class="quantity-input" type="number" value="0" onchange="changeQuantity('a', event)">
+            </div> 
+            <div class="order-element-body">
+                <p>Muối</p>
+                <p id="a1">0 gram</p>
+            </div> 
+            <div class="order-element-body">
+                <p>Đường</p>
+                <p id="a2">0 gram</p>
+            </div> 
+            <div class="order-element-body">
+                <p>Bột ngọt</p>
+                <p id="a3">0 gram</p>
+            </div>
+            <div class="order-element-body">
+                <p>Hạt nêm</p>
+                <p id="a4">0 gram</p>
+            </div>
+            <div class="order-element-body">
+                <p>Trứng</p>
+                <p id="a5">0 quả</p>
+            </div>
+            <div class="order-element-body">
+                <p>Màu điều</p>
+                <p id="a6">0 gram</p>
+            </div>     
+        </div>
+        <div class="order-element">
+            <div class="order-element-header">
+                <p>GÀ XỐI MỠ</p>
+                <input class="quantity-input" type="number" value="0" onchange="changeQuantity('b', event)">
+            </div> 
+            <div class="order-element-body">
+                <p>Dầu hào</p>
+                <p id="b1">0 gram</p>
+            </div> 
+            <div class="order-element-body">
+                <p>Nước tương việt</p>
+                <p id="b2">0 gram</p>
+            </div>
+            <div class="order-element-body">
+                <p>Muối</p>
+                <p id="b3">0 gram</p>
+            </div>
+            <div class="order-element-body">
+                <p>Đường</p>
+                <p id="b4">0 gram</p>
+            </div>  
+            <div class="order-element-body">
+                <p>Bột ngọt</p>
+                <p id="b5">0 gram</p>
+            </div>
+            <div class="order-element-body">
+                <p>Xì dầu</p>
+                <p id="b6">0 gram</p>
+            </div>    
+        </div>
+        <div class="order-element">
+            <div class="order-element-header">
+                <p>BENTO CHAHAN</p>
+                <input class="quantity-input" type="number" value="0" onchange="changeQuantity('c', event)">
+            </div> 
+            <div class="order-element-body">
+                <p>Hạt nêm Nhật</p>
+                <p id="c1">0 gram</p>
+            </div> 
+            <div class="order-element-body">
+                <p>Tiêu</p>
+                <p id="c2">0 gram</p>
+            </div> 
+            <div class="order-element-body">
+                <p>Nước tương Nhật</p>
+                <p id="c3">0 gram</p>
+            </div> 
+            <div class="order-element-body">
+                <p>Trứng</p>
+                <p id="c4">0 quả</p>
+            </div>
+            <div class="order-element-body">
+                <p>Đường</p>
+                <p id="c5">0 gram</p>
+            </div> 
+        </div>
+        <div class="order-element">
+            <div class="order-element-header">
+                <p>OKONOMI HẢI SẢN</p>
+                <input class="quantity-input" type="number" value="0" id="d" onchange="changeQuantity('d', event)">
+            </div> 
+            <div class="order-element-body">
+                <p>Bột oko</p>
+                <p id="d1">0 gram</p>
+            </div> 
+            <div class="order-element-body">
+                <p>Nước</p>
+                <p id="d2">0 gram</p>
+            </div> 
+            <div class="order-element-body">
+                <p>Trứng</p>
+                <p id="d3">0 quả</p>
+            </div>
+        </div>
+        <div class="order-element">
+            <div class="order-element-header">
+                <p>BENTO GÀ TERIYAKI</p>
+                <input class="quantity-input" type="number" value="0" id="e" onchange="changeQuantity('e', event)">
+            </div> 
+            <div class="order-element-body">
+                <p>Sốt TERIYAKI</p>
+                <p id="e1">0 gram</p>
+            </div> 
+        </div>
+        <div class="order-element">
+            <div class="order-element-header">
+                <p>MÌ XÀO OMUSOBA</p>
+                <input class="quantity-input" type="number" value="0" id="f" onchange="changeQuantity('f', event)">
+            </div> 
+            <div class="order-element-body">
+                <p>Sốt Yaki</p>
+                <p id="f1">0 gram</p>
+            </div> 
+            <div class="order-element-body">
+                <p>Trứng</p>
+                <p id="f2">0 quả</p>
+            </div> 
+        </div>
+        <div class="order-element">
+            <div class="order-element-header">
+                <p>XÔI BÁT BỬU</p>
+                <input class="quantity-input" type="number" value="0" id="g" onchange="changeQuantity('g', event)">
+            </div> 
+            <div class="order-element-body">
+                <p>Xì dầu</p>
+                <p id="g1">0 gram</p>
+            </div> 
+            <div class="order-element-body">
+                <p>Dầu hào</p>
+                <p id="g2">0 gram</p>
+            </div> 
+            <div class="order-element-body">
+                <p>Nước tương Việt</p>
+                <p id="g3">0 gram</p>
+            </div> 
+            <div class="order-element-body">
+                <p>Dầu mè</p>
+                <p id="g4">0 gram</p>
+            </div> 
+            <div class="order-element-body">
+                <p>Nước</p>
+                <p id="g5">0 gram</p>
+            </div>
+            <div class="order-element-body">
+                <p>Hạt nêm</p>
+                <p id="g6">0 gram</p>
+            </div>  
+            <div class="order-element-body">
+                <p>Đường</p>
+                <p id="g7">0 gram</p>
+            </div>
+            <div class="order-element-body">
+                <p>Bột ngọt</p>
+                <p id="g8">0 gram</p>
+            </div>  
+        </div>
+        <div class="order-element">
+            <div class="order-element-header">
+                <p>XÔI TRẮNG</p>
+                <input class="quantity-input" type="number" value="0" onchange="changeQuantity('h', event)">
+            </div> 
+            <div class="order-element-body">
+                <p>Muối</p>
+                <p id="h1">0 gram</p>
+            </div> 
+            <div class="order-element-body">
+                <p>Nước cốt dừa</p>
+                <p id="h2">0 gram</p>
+            </div> 
+        </div>
+    </div>
+</body>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="../JS/seasonings_ready.js"></script>
+</html>

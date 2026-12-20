@@ -1,0 +1,111 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Space Grotesk", sans-serif;
+    list-style-type: none;
+    transition: 0.2s linear all;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+#header
+{
+    position: fixed;
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    top: 0;
+    left: 0;
+    z-index: 100;
+    background-color: white;
+}
+
+.header-element
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.icon
+{
+    width: 2rem;
+    height: 2rem;
+}
+
+#logo
+{
+    width: 100%;
+    height: 2rem;
+}
+
+#first-title
+{
+    margin: 5.5rem 1rem 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 1.5rem;
+}
+
+#order-table
+{
+    margin: 0.5rem 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.order-element
+{
+    border: 1px solid lightgray;
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+}
+
+.order-element:nth-child(even) {
+  background-color: whitesmoke;
+}
+
+.order-element-header
+{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0 0 0.5rem 0;
+    border-bottom: 1px solid lightgray;
+}
+
+.order-element-header p
+{
+    font-size: 1.2rem;
+}
+
+.order-element-body
+{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 0.5rem;
+}
+
+.quantity-input
+{
+    width: 4rem;
+    height: 3rem;
+    text-align: center;
+    font-size: 2rem;
+    border-radius: 0.5rem;
+    outline: none;
+    border: 1px solid lightgray;
+}
