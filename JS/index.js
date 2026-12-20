@@ -1,3 +1,3 @@
 function link(seasonings_ready) {
-    location.href = "file:///C:/Users/Admin/Downloads/Code/html/" + seasonings_ready + ".html"; 
+    location.href = "https://aeon-one-nu.vercel.app/" + seasonings_ready + ".html"; 
 }
